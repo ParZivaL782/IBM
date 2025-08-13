@@ -1,0 +1,100 @@
+[
+    {
+        "field_name": "insuredName",
+        "index_name": "claim",
+        "data_type": "text",
+        "natural_language_description": "The name of the individual or entity that holds the insurance policy associated with the claim.",
+        "sample_value": ""
+    },
+    {
+        "field_name": "agencyDescription",
+        "index_name": "claim",
+        "data_type": "text",
+        "natural_language_description": "The agencyDescription field contains a textual description of the agency involved in the claim, providing context about the organization or entity handling or associated with the claim.",
+        "sample_value": ""
+    },
+    {
+        "field_name": "claimAmount",
+        "index_name": "claim",
+        "data_type": "double",
+        "natural_language_description": "The claimAmount field represents the monetary value of a claim, storing the total amount associated with a particular claim in a numeric format, allowing for precise calculations and aggregations.",
+        "sample_value": ""
+    },
+    {
+        "field_name": "claimAgeDescription",
+        "index_name": "claim",
+        "data_type": "keyword",
+        "natural_language_description": "This field categorizes claims based on their age, indicating whether they were filed within 30 days or are older than 30 days.",
+        "sample_value": "Within 30 days, Older than 30 days"
+    },
+    {
+        "field_name": "causeOfLoss",
+        "index_name": "claim",
+        "data_type": "keyword",
+        "natural_language_description": "The causeOfLoss field stores the primary reason or event that led to a claim being filed, such as accidents, natural disasters, or other damaging events.",
+        "sample_value": "Natural Disaster, Collision, Fire Damage, Liability, Weather, Theft, Medical"
+    },
+    {
+        "field_name": "claimContentText",
+        "index_name": "claim",
+        "data_type": "text",
+        "natural_language_description": "The claimContentText field stores the textual content or description of a claim, allowing for full-text search and analysis of claim details.",
+        "sample_value": ""
+    },
+    {
+        "field_name": "pageNumber",
+        "index_name": "claim",
+        "data_type": "integer",
+        "natural_language_description": "The page number associated with a claim document or form, indicating the sequential position of the page within the document.",
+        "sample_value": "1, 2, 3, 4, 5, 6"
+    },
+    {
+        "field_name": "claimNumber",
+        "index_name": "claim",
+        "data_type": "keyword",
+        "natural_language_description": "A unique identifier for a claim, typically in the format 'CLM-' followed by a numeric sequence, used to distinguish and reference individual claims within the system.",
+        "sample_value": "CLM-101776, CLM-101141, CLM-102418, CLM-102227, CLM-102919, CLM-100078, CLM-101478, CLM-102609, CLM-100627, CLM-100741, CLM-102379, CLM-101809, CLM-100015, CLM-102845, CLM-102934, CLM-100928, CLM-100400, CLM-102663, CLM-100992, CLM-102162"
+    },
+    {
+        "field_name": "accidentDate",
+        "index_name": "claim",
+        "data_type": "date",
+        "natural_language_description": "The accidentDate field represents the date on which an accident occurred, stored as a Unix timestamp in milliseconds, providing a precise point in time for when the incident took place.",
+        "sample_value": "1680825600000, 1681603200000, 1681862400000, 1685836800000, 1687132800000, 1689638400000, 1693958400000, 1698192000000, 1703116800000, 1703721600000, 1705190400000, 1730073600000, 1710374400000, 1709251200000, 1714780800000, 1720310400000, 1731369600000, 1740009600000, 1749600000000, 1741824000000"
+    },
+    {
+        "field_name": "closedDate",
+        "index_name": "claim",
+        "data_type": "date",
+        "natural_language_description": "The date when a claim was closed, represented as a Unix timestamp in milliseconds.",
+        "sample_value": "1675468800000, 1676073600000, 1680998400000, 1678233600000, 1680912000000, 1681603200000, 1684281600000, 1687219200000, 1689638400000, 1695686400000, 1705536000000, 1749772800000, 1730073600000, 1709251200000, 1720310400000, 1753488000000, 1716249600000, 1725062400000, 1754438400000, 1739836800000"
+    },
+    {
+        "field_name": "index_name",
+        "index_name": "claim",
+        "data_type": "keyword",
+        "natural_language_description": "The name of the index where the claim data is stored, which in this case is 'claim', indicating the index itself.",
+        "sample_value": "claim"
+    },
+    {
+        "field_name": "openDate",
+        "index_name": "claim",
+        "data_type": "date",
+        "natural_language_description": "The openDate field represents the date when a claim was opened, stored as a Unix timestamp in milliseconds, indicating the exact moment a claim was initiated or started within the system.",
+        "sample_value": "1675468800000, 1676332800000, 1686355200000, 1690675200000, 1700438400000, 1700611200000, 1703721600000, 1705881600000, 1710374400000, 1713139200000, 1720396800000, 1744934400000, 1749772800000, 1740009600000, 1747958400000, 1722470400000, 1729728000000, 1729900800000, 1731801600000, 1739836800000"
+    },
+    {
+        "field_name": "reportedDate",
+        "index_name": "claim",
+        "data_type": "date",
+        "natural_language_description": "The date when a claim was reported, stored as a Unix timestamp in milliseconds, representing the number of milliseconds that have elapsed since January 1, 1970, at 00:00:00 UTC.",
+        "sample_value": "1681603200000, 1682035200000, 1690848000000, 1690675200000, 1687132800000, 1692662400000, 1694476800000, 1703116800000, 1708646400000, 1720310400000, 1725235200000, 1730073600000, 1734912000000, 1739750400000, 1742428800000, 1747958400000, 1734393600000, 1748217600000, 1749600000000, 1739836800000"
+    },
+    {
+        "field_name": "policyNumber",
+        "index_name": "claim",
+        "data_type": "keyword",
+        "natural_language_description": "The policyNumber field stores a unique identifier for an insurance policy, typically in a formatted string that includes a prefix, a numeric policy identifier, and a suffix, which can be used to reference and manage insurance claims.",
+        "sample_value": "22-343904-03, 25-443254-28, 24-844007-09, 24-447195-12, 23-226124-97, 23-109585-28, 22-325636-85, 22-896922-93, 25-467544-76, 24-522548-19, 24-993884-29, 23-316800-84, 24-477114-66, 22-431889-49, 22-266082-67, 25-748024-55, 24-938373-46, 25-869105-99, 22-240855-97, 24-732958-21"
+    }
+]
